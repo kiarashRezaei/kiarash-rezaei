@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 138">
+  <title>Wireless forecast with a changing uncertainty band</title>
+  <defs>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path d="M23 0H0V23" fill="none" stroke="#99b7d0" stroke-width=".8" opacity=".6"/>
+    </pattern>
+    <circle id="step" r="4.3" fill="#fff" stroke="#235891" stroke-width="2.1"/>
+  </defs>
+  <path fill="#eaf1f9" d="M0 0h540v138H0z"/>
+  <path fill="url(#grid)" d="M0 0h540v138H0z"/>
+  <path d="M138 0v138" stroke="#5880ac" stroke-dasharray="4 4"/>
+  <path fill="#a2c6e8" fill-opacity=".72" d="M138 66C175 86 209 11 253 21S305 89 368 44 441 11 483 31 523 50 548 39V110C487 135 454 57 398 89S312 146 253 62 180 134 138 66"/>
+  <path d="M138 66C175 86 209 11 253 21S305 89 368 44 441 11 483 31 523 50 548 39M138 66C180 134 194-22 253 62S342 121 398 89 487 135 548 110" fill="none" stroke="#658fc0" stroke-width="1.25" stroke-dasharray="4 4"/>
+  <path d="M-5 91C33 85 34 31 69 36S112 47 138 66" fill="none" stroke="#173858" stroke-width="3"/>
+  <path d="M138 66C178 107 211 2 253 41S305 119 368 76 441 34 483 61 529 85 548 73" fill="none" stroke="#235891" stroke-width="3"/>
+  <use href="#step" x="23" y="74"/>
+  <use href="#step" x="69" y="36"/>
+  <use href="#step" x="138" y="66"/>
+  <use href="#step" x="196" y="56"/>
+  <use href="#step" x="253" y="41"/>
+  <use href="#step" x="311" y="94"/>
+  <use href="#step" x="368" y="76"/>
+  <use href="#step" x="426" y="44"/>
+  <use href="#step" x="483" y="61"/>
+</svg>

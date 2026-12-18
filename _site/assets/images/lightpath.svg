@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 138">
+  <title>Optical network with a highlighted route</title>
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r=".75" fill="#6ba6a4" opacity=".38"/>
+    </pattern>
+    <circle id="node" r="4.3" fill="#fff" stroke="#78a9ad" stroke-width="1.6"/>
+    <g id="hop">
+      <circle r="10" fill="#077b76" opacity=".14"/>
+      <circle r="5.6" fill="#077b76" stroke="#fff" stroke-width="2.3"/>
+    </g>
+  </defs>
+  <path fill="#e1f3ef" d="M0 0h540v138H0z"/>
+  <path fill="url(#grid)" d="M0 0h540v138H0z"/>
+  <g stroke="#86b7b7" fill="none" stroke-width="1.2">
+    <path d="M-20 21 55 82 109 26 181 43 198-6M-16 105 55 82 147 112 181 43 260 90 300 24 375 56 456 26 560 55M109 26 90-15M109 26 147 112 260 90 234 155M181 43 300 24 317-18M300 24 456 26 474 89 562 121M260 90 346 115 375 56 474 89 426 161M346 115 374 148M346 115 474 89 548 20M147 112 110 164M375 56 390-15M55 82 33 151"/>
+    <path stroke-dasharray="4 4" d="M55 82 50-8M147 112 301 24M260 90 474 89M456 26 502-10"/>
+  </g>
+  <g fill="none" stroke="#007874" stroke-linejoin="round">
+    <path stroke-width="8" opacity=".14" d="M55 82 181 43 260 90 375 56 474 89"/>
+    <path stroke-width="3" d="M55 82 181 43 260 90 375 56 474 89"/>
+  </g>
+  <use href="#node" x="109" y="26"/>
+  <use href="#node" x="147" y="112"/>
+  <use href="#node" x="300" y="24"/>
+  <use href="#node" x="346" y="115"/>
+  <use href="#node" x="456" y="26"/>
+  <use href="#hop" x="55" y="82"/>
+  <use href="#hop" x="181" y="43"/>
+  <use href="#hop" x="260" y="90"/>
+  <use href="#hop" x="375" y="56"/>
+  <use href="#hop" x="474" y="89"/>
+  <path d="m108 60 11 2-8 7m301 4 11-1-8-7" fill="#007874"/>
+</svg>

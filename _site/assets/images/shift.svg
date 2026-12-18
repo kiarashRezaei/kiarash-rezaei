@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 138">
+  <title>Two overlapping distributions before and after a shift</title>
+  <defs>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path d="M23 0H0V23" fill="none" stroke="#90bdbf" opacity=".45"/>
+    </pattern>
+    <path id="density" d="M0 115C95 115 108 22 183 22S254 115 366 115"/>
+  </defs>
+  <path fill="#e1f3ef" d="M0 0h540v138H0z"/>
+  <path fill="url(#grid)" d="M0 0h540v138H0z"/>
+  <path d="M0 115h540" stroke="#78aca9"/>
+  <use href="#density" fill="#6ba6a4" fill-opacity=".29" stroke="#487981" stroke-width="2.6" stroke-dasharray="6 4"/>
+  <use href="#density" x="170" fill="#6acbb4" fill-opacity=".44" stroke="#00746c" stroke-width="3"/>
+  <path d="M183 22v93m170-93v93" stroke="#00746c" stroke-dasharray="4 4" stroke-width="1.5"/>
+  <path d="M235 22h66m-7-6 7 6-7 6" fill="none" stroke="#1b666a" stroke-linecap="round" stroke-width="2.3"/>
+  <g fill="#fff" stroke="#00746c" stroke-width="2">
+    <circle cx="183" cy="22" r="4.3"/>
+    <circle cx="353" cy="22" r="4.3"/>
+  </g>
+</svg>
